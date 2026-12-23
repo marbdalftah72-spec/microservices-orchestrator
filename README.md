@@ -141,3 +141,17 @@ Ammar, AI Engineer.
 ![Microservices Orchestrator repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=microservices-orchestrator&theme=tokyonight&hide_border=true)
 
 [🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+
+---
+
+## Visual Identity and Quality
+
+![Microservices Orchestrator logo](assets/logo.svg)
+
+![Python](https://img.shields.io/badge/Python-stdlib%20only-3776AB?logo=python&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-repository-181717?logo=github&logoColor=white)
+![LinkedIn](https://img.shields.io/badge/LinkedIn-Ammar%20Abdelfattah-0A66C2?logo=linkedin&logoColor=white)
+
+- [Visual identity](docs/VISUAL_IDENTITY.md) — logo, palette, asset sizes.
+- [Quality checklist](docs/QUALITY_CHECKLIST.md) — fresh-clone commands
+  and the verified test run (63 tests).
