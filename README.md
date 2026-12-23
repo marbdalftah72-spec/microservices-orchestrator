@@ -16,7 +16,7 @@ No third-party packages. No network access needed to run the demo or tests.
 ## Quick start
 
 ```bash
-cd project75-microservices-orchestrator
+cd microservices-orchestrator
 PYTHONPATH=src python3 -m microservices_orchestrator --state /tmp/state.json demo
 PYTHONPATH=src python3 examples/demo.py
 PYTHONPATH=src python3 -m unittest discover -s tests -v
@@ -140,7 +140,7 @@ Ammar, AI Engineer.
 
 ![Microservices Orchestrator repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=microservices-orchestrator&theme=tokyonight&hide_border=true)
 
-[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
 
 ---
 
